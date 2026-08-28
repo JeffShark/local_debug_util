@@ -1,0 +1,23 @@
+# ===== 构建产物（本地调试生成，不入库） =====
+demo.exe
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+*.out
+
+# ===== 构建目录 =====
+out/
+build/
+CMakeCache.txt
+CMakeFiles/
+
+# ===== IDE 缓存 =====
+.vs/
+.vscode/
+*.user
+
+# ===== 压缩包与冗余副本 =====
+*.zip
+test_util_project/test_util_project/
