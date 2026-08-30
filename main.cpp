@@ -83,11 +83,13 @@ int main() {
     test_util.freeTree(tree);
 
     // ---------- 4. 二叉树：前序 + 中序 唯一构建 ----------
-    //       3
-    //      / \
-    //     9  20
-    //       /  \
-    //      15   7
+    /* 前序 [3,9,20,15,7] 与中序 [9,3,15,20,7] 唯一确定：
+            3
+           / \
+          9   20
+             /  \
+            15   7
+    */
     TreeNode* tree2 = test_util.buildBinaryTree({3, 9, 20, 15, 7}, {9, 3, 15, 20, 7});
     test_util.printTree(tree2);
     test_util.assertEq(vector<int>({9, 3, 15, 20, 7}), test_util.inorderVector(tree2), "中序回读一致");

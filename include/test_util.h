@@ -1,4 +1,4 @@
-﻿// ============================================================================
+// ============================================================================
 // test_util.h — 本地刷题调试辅助工具库（单头文件，C++11 及以上）
 //
 // 引入方式：只需 include 本头文件，即可使用全局单例对象 test_util：
@@ -52,6 +52,10 @@
 #include <windows.h>
 #ifdef ERROR
 #undef ERROR  // 避免与下方 LogLevel::ERROR 枚举名冲突
+#endif
+// 旧版 Windows SDK / MinGW-w64 头文件可能未定义该宏，手动补齐（值取自 wincon.h）
+#ifndef ENABLE_VIRTUAL_TERMINAL_PROCESSING
+#define ENABLE_VIRTUAL_TERMINAL_PROCESSING 0x0004
 #endif
 #endif
 
